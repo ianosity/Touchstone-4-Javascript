@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | North Star Bakery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/bakery-logo.png" alt="North Star Bakery logo">
+
+        <h1>Our Bakery Products</h1>
+
+        <p>Freshly baked favorites for every occasion.</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Explore Our Products</h2>
+
+            <p>
+                From fresh breads to sweet pastries, North Star Bakery
+                has something delicious for everyone.
+            </p>
+        </section>
+
+        <section>
+            <h2>Fresh Breads</h2>
+
+            <figure>
+                <img src="images/bakery-bread.jpg"
+                     alt="Fresh artisan bread from North Star Bakery">
+
+                <figcaption>
+                    Freshly baked breads made with care.
+                </figcaption>
+            </figure>
+
+            <p>
+                Enjoy our selection of fresh breads, perfect for
+                breakfast, lunch, or sharing with family.
+            </p>
+        </section>
+
+        <section>
+            <h2>Signature Loaf</h2>
+
+            <figure>
+                <img src="images/bakery-signature-loaf.jpg"
+                     alt="North Star Bakery signature loaf">
+
+                <figcaption>
+                    Our signature loaf, baked fresh.
+                </figcaption>
+            </figure>
+
+            <p>
+                A bakery favorite with a delicious flavor and
+                a freshly baked crust.
+            </p>
+        </section>
+
+        <section>
+            <h2>Pastries and Custom Cakes</h2>
+
+            <p>
+                Treat yourself to something sweet or ask us about
+                creating a custom cake for your next celebration.
+            </p>
+        </section>
+
+        <!-- Interactive Saved Order Feature -->
+
+        <section id="order-builder">
+
+            <h2>Build Your Bakery Order</h2>
+
+            <p>
+                Choose your favorite bakery items and save them
+                to your list for later.
+            </p>
+
+            <label for="product-select">
+                Choose a bakery item:
+            </label>
+
+            <select id="product-select">
+                <option value="">Select an item</option>
+                <option value="Fresh Breads">Fresh Breads</option>
+                <option value="Signature Loaf">Signature Loaf</option>
+                <option value="Pastries">Pastries</option>
+                <option value="Custom Cakes">Custom Cakes</option>
+            </select>
+
+            <button type="button" id="add-product">
+                Add to My Order
+            </button>
+
+            <h3>My Saved Order</h3>
+
+            <ul id="saved-order"></ul>
+
+            <button type="button" id="clear-order">
+                Clear My Order
+            </button>
+
+            <p id="order-message" aria-live="polite"></p>
+
+        </section>
+
+        <section>
+            <h2>Ready to Place an Inquiry?</h2>
+
+            <p>
+                Contact us to ask questions or request a preferred
+                pickup date for your bakery items.
+            </p>
+
+            <a href="contact.html">Contact the Bakery</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

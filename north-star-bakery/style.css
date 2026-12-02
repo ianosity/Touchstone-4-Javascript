@@ -1,0 +1,353 @@
+
+/* ==========================================
+   NORTH STAR BAKERY - WEBSITE STYLES
+   ========================================== */
+
+
+/* ==========================================
+   1. COLOR PALETTE AND GLOBAL SETTINGS
+   ========================================== */
+
+:root {
+    --cream: #FFF8ED;
+    --brown: #4B3025;
+    --gold: #C28B45;
+    --white: #FFFFFF;
+
+    --heading-font: Georgia, serif;
+    --body-font: Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--cream);
+    color: var(--brown);
+    font-family: var(--body-font);
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   2. HEADINGS AND TEXT
+   ========================================== */
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 2.2rem;
+}
+
+h2 {
+    color: var(--brown);
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: var(--brown);
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+
+/* ==========================================
+   3. HEADER AND NAVIGATION
+   ========================================== */
+
+header {
+    background-color: var(--brown);
+    color: var(--white);
+    padding: 20px;
+    text-align: center;
+}
+
+header img {
+    width: 120px;
+    height: auto;
+}
+
+header h1 {
+    color: var(--white);
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    color: var(--gold);
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   4. MAIN CONTENT AND SECTIONS
+   ========================================== */
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+figure {
+    margin: 20px 0;
+}
+
+
+/* ==========================================
+   5. IMAGES AND MEDIA
+   ========================================== */
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-style: italic;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+audio,
+video {
+    display: block;
+    max-width: 100%;
+    margin: 20px 0;
+}
+
+
+/* ==========================================
+   6. LINKS AND BUTTONS
+   ========================================== */
+
+a {
+    color: var(--brown);
+}
+
+main a {
+    font-weight: bold;
+}
+
+button {
+    background-color: var(--brown);
+    color: var(--white);
+
+    border: none;
+    border-radius: 5px;
+
+    padding: 12px 18px;
+    margin: 5px;
+
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+button:hover,
+button:focus {
+    background-color: var(--gold);
+    color: var(--brown);
+}
+
+
+/* ==========================================
+   7. FORMS AND INPUT FIELDS
+   ========================================== */
+
+form,
+#order-builder {
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+fieldset {
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+}
+
+
+/* ==========================================
+   8. FORM VALIDATION MESSAGES
+   ========================================== */
+
+.error-message {
+    display: block;
+    color: #B3261E;
+    font-size: 0.9rem;
+    margin-top: 4px;
+    font-weight: bold;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    border: 2px solid #B3261E;
+}
+
+#order-message,
+#form-message {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* ==========================================
+   9. SAVED ORDER LIST
+   ========================================== */
+
+#saved-order {
+    padding-left: 25px;
+}
+
+#saved-order li {
+    margin-bottom: 12px;
+}
+
+#saved-order button {
+    font-size: 0.85rem;
+    padding: 7px 12px;
+}
+
+
+/* ==========================================
+   10. FOOTER
+   ========================================== */
+
+footer {
+    background-color: var(--brown);
+    color: var(--white);
+
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* ==========================================
+   11. RESPONSIVE DESIGN
+   ========================================== */
+
+/* Styles for tablets and larger screens */
+@media (min-width: 768px) {
+
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    main {
+        padding: 35px;
+    }
+
+    form,
+    #order-builder {
+        padding: 30px;
+    }
+}
+
+
+/* Styles for smaller mobile screens */
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
